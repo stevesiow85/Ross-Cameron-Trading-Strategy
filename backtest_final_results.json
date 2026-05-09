@@ -1,0 +1,878 @@
+{
+  "trade_setups": [
+    {
+      "symbol": "AGL",
+      "quality_score": 1.0,
+      "entry_price": 54.71,
+      "stop_price": 54.16,
+      "target_price": 55.8,
+      "exits": {
+        "exit_1": {
+          "price": 55.26,
+          "quantity_pct": 0.33,
+          "target_profit": 0.55
+        },
+        "exit_2": {
+          "price": 55.54,
+          "quantity_pct": 0.33,
+          "target_profit": 0.83
+        },
+        "exit_3": {
+          "price": 55.81,
+          "quantity_pct": 0.34,
+          "target_profit": 1.1
+        },
+        "stop_loss": 54.16
+      },
+      "gap_pct": -0.0981,
+      "volume_ratio": 12.89,
+      "rsi": 54.5,
+      "catalyst": "high_volume_event",
+      "catalyst_strength": 0.7,
+      "catalyst_confidence": "medium",
+      "risk_reward_ratio": 1.98
+    },
+    {
+      "symbol": "BEG",
+      "quality_score": 1.0,
+      "entry_price": 82.26,
+      "stop_price": 81.44,
+      "target_price": 83.91,
+      "exits": {
+        "exit_1": {
+          "price": 83.08,
+          "quantity_pct": 0.33,
+          "target_profit": 0.82
+        },
+        "exit_2": {
+          "price": 83.49,
+          "quantity_pct": 0.33,
+          "target_profit": 1.23
+        },
+        "exit_3": {
+          "price": 83.9,
+          "quantity_pct": 0.34,
+          "target_profit": 1.64
+        },
+        "stop_loss": 81.44
+      },
+      "gap_pct": 0.0865,
+      "volume_ratio": 10.5,
+      "rsi": 67.6,
+      "catalyst": "high_volume_event",
+      "catalyst_strength": 0.7,
+      "catalyst_confidence": "medium",
+      "risk_reward_ratio": 2.01
+    },
+    {
+      "symbol": "DHX",
+      "quality_score": 0.984,
+      "entry_price": 3.45,
+      "stop_price": 3.42,
+      "target_price": 3.52,
+      "exits": {
+        "exit_1": {
+          "price": 3.48,
+          "quantity_pct": 0.33,
+          "target_profit": 0.03
+        },
+        "exit_2": {
+          "price": 3.5,
+          "quantity_pct": 0.33,
+          "target_profit": 0.05
+        },
+        "exit_3": {
+          "price": 3.51,
+          "quantity_pct": 0.34,
+          "target_profit": 0.06
+        },
+        "stop_loss": 3.42
+      },
+      "gap_pct": 0.0748,
+      "volume_ratio": 27.88,
+      "rsi": 75.0,
+      "catalyst": "high_volume_event",
+      "catalyst_strength": 0.7,
+      "catalyst_confidence": "medium",
+      "risk_reward_ratio": 2.33
+    },
+    {
+      "symbol": "FTW",
+      "quality_score": 0.918,
+      "entry_price": 11.19,
+      "stop_price": 11.08,
+      "target_price": 11.41,
+      "exits": {
+        "exit_1": {
+          "price": 11.3,
+          "quantity_pct": 0.33,
+          "target_profit": 0.11
+        },
+        "exit_2": {
+          "price": 11.35,
+          "quantity_pct": 0.33,
+          "target_profit": 0.16
+        },
+        "exit_3": {
+          "price": 11.41,
+          "quantity_pct": 0.34,
+          "target_profit": 0.22
+        },
+        "stop_loss": 11.08
+      },
+      "gap_pct": 0.0537,
+      "volume_ratio": 11.14,
+      "rsi": 58.3,
+      "catalyst": "high_volume_event",
+      "catalyst_strength": 0.7,
+      "catalyst_confidence": "medium",
+      "risk_reward_ratio": 2.0
+    },
+    {
+      "symbol": "MPX",
+      "quality_score": 0.903,
+      "entry_price": 8.88,
+      "stop_price": 8.79,
+      "target_price": 9.06,
+      "exits": {
+        "exit_1": {
+          "price": 8.97,
+          "quantity_pct": 0.33,
+          "target_profit": 0.09
+        },
+        "exit_2": {
+          "price": 9.02,
+          "quantity_pct": 0.33,
+          "target_profit": 0.14
+        },
+        "exit_3": {
+          "price": 9.06,
+          "quantity_pct": 0.34,
+          "target_profit": 0.18
+        },
+        "stop_loss": 8.79
+      },
+      "gap_pct": 0.0491,
+      "volume_ratio": 18.01,
+      "rsi": 53.6,
+      "catalyst": "high_volume_event",
+      "catalyst_strength": 0.7,
+      "catalyst_confidence": "medium",
+      "risk_reward_ratio": 2.0
+    },
+    {
+      "symbol": "MTW",
+      "quality_score": 0.897,
+      "entry_price": 12.98,
+      "stop_price": 12.85,
+      "target_price": 13.24,
+      "exits": {
+        "exit_1": {
+          "price": 13.11,
+          "quantity_pct": 0.33,
+          "target_profit": 0.13
+        },
+        "exit_2": {
+          "price": 13.18,
+          "quantity_pct": 0.33,
+          "target_profit": 0.2
+        },
+        "exit_3": {
+          "price": 13.24,
+          "quantity_pct": 0.34,
+          "target_profit": 0.26
+        },
+        "stop_loss": 12.85
+      },
+      "gap_pct": -0.047,
+      "volume_ratio": 21.76,
+      "rsi": 60.0,
+      "catalyst": "high_volume_event",
+      "catalyst_strength": 0.7,
+      "catalyst_confidence": "medium",
+      "risk_reward_ratio": 2.0
+    },
+    {
+      "symbol": "ABX",
+      "quality_score": 0.887,
+      "entry_price": 8.97,
+      "stop_price": 8.88,
+      "target_price": 9.15,
+      "exits": {
+        "exit_1": {
+          "price": 9.06,
+          "quantity_pct": 0.33,
+          "target_profit": 0.09
+        },
+        "exit_2": {
+          "price": 9.1,
+          "quantity_pct": 0.33,
+          "target_profit": 0.13
+        },
+        "exit_3": {
+          "price": 9.15,
+          "quantity_pct": 0.34,
+          "target_profit": 0.18
+        },
+        "stop_loss": 8.88
+      },
+      "gap_pct": -0.0437,
+      "volume_ratio": 24.79,
+      "rsi": 64.8,
+      "catalyst": "high_volume_event",
+      "catalyst_strength": 0.7,
+      "catalyst_confidence": "medium",
+      "risk_reward_ratio": 2.0
+    }
+  ],
+  "high_quality_candidates": [
+    {
+      "symbol": "AMD",
+      "quality_score": 0.973,
+      "gap_pct": 0.0917,
+      "volume_ratio": 9.11,
+      "rsi": 66.5,
+      "price": 445.93,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "ADV",
+      "quality_score": 0.925,
+      "gap_pct": -0.1074,
+      "volume_ratio": 7.49,
+      "rsi": 33.1,
+      "price": 39.66,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "WYY",
+      "quality_score": 0.894,
+      "gap_pct": -0.0573,
+      "volume_ratio": 8.85,
+      "rsi": 54.5,
+      "price": 8.15,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "JKS",
+      "quality_score": 0.878,
+      "gap_pct": 0.0634,
+      "volume_ratio": 7.65,
+      "rsi": 48.5,
+      "price": 24.81,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "GNS",
+      "quality_score": 0.87,
+      "gap_pct": -0.0517,
+      "volume_ratio": 8.6,
+      "rsi": 52.6,
+      "price": 0.25,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AMN",
+      "quality_score": 0.868,
+      "gap_pct": 0.2579,
+      "volume_ratio": 5.6,
+      "rsi": 66.7,
+      "price": 28.24,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "KN",
+      "quality_score": 0.816,
+      "gap_pct": 0.0355,
+      "volume_ratio": 8.49,
+      "rsi": 40.7,
+      "price": 35.01,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "HTT",
+      "quality_score": 0.811,
+      "gap_pct": -0.0221,
+      "volume_ratio": 9.73,
+      "rsi": 50.0,
+      "price": 2.21,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "ARW",
+      "quality_score": 0.804,
+      "gap_pct": 0.0283,
+      "volume_ratio": 8.85,
+      "rsi": 64.3,
+      "price": 195.2,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "HHH",
+      "quality_score": 0.799,
+      "gap_pct": 0.0335,
+      "volume_ratio": 8.15,
+      "rsi": 72.0,
+      "price": 65.65,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "BDX",
+      "quality_score": 0.792,
+      "gap_pct": -0.0316,
+      "volume_ratio": 8.11,
+      "rsi": 54.8,
+      "price": 148.42,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "CCM",
+      "quality_score": 0.789,
+      "gap_pct": 0.035,
+      "volume_ratio": 7.65,
+      "rsi": 50.6,
+      "price": 5.32,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "DQ",
+      "quality_score": 0.787,
+      "gap_pct": 0.0272,
+      "volume_ratio": 8.42,
+      "rsi": 56.5,
+      "price": 18.89,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "ABM",
+      "quality_score": 0.78,
+      "gap_pct": -0.0132,
+      "volume_ratio": 9.61,
+      "rsi": 71.2,
+      "price": 40.22,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "META",
+      "quality_score": 0.772,
+      "gap_pct": -0.0096,
+      "volume_ratio": 9.73,
+      "rsi": 39.9,
+      "price": 610.91,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AIV",
+      "quality_score": 0.77,
+      "gap_pct": -0.0093,
+      "volume_ratio": 9.72,
+      "rsi": 57.1,
+      "price": 4.27,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "P",
+      "quality_score": 0.768,
+      "gap_pct": 0.0078,
+      "volume_ratio": 9.81,
+      "rsi": 56.3,
+      "price": 76.64,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "BMR",
+      "quality_score": 0.766,
+      "gap_pct": 0.0313,
+      "volume_ratio": 7.27,
+      "rsi": 53.8,
+      "price": 1.98,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "ACET",
+      "quality_score": 0.761,
+      "gap_pct": 0.0373,
+      "volume_ratio": 6.49,
+      "rsi": 62.5,
+      "price": 8.63,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "DNP",
+      "quality_score": 0.76,
+      "gap_pct": 0.0085,
+      "volume_ratio": 9.43,
+      "rsi": 54.1,
+      "price": 10.71,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "EOS",
+      "quality_score": 0.759,
+      "gap_pct": 0.0093,
+      "volume_ratio": 9.33,
+      "rsi": 53.7,
+      "price": 22.8,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "EPU",
+      "quality_score": 0.756,
+      "gap_pct": 0.02,
+      "volume_ratio": 8.11,
+      "rsi": 77.5,
+      "price": 83.48,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "NP",
+      "quality_score": 0.754,
+      "gap_pct": -0.0331,
+      "volume_ratio": 6.69,
+      "rsi": 51.4,
+      "price": 29.46,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "INN",
+      "quality_score": 0.752,
+      "gap_pct": 0.0157,
+      "volume_ratio": 8.44,
+      "rsi": 50.0,
+      "price": 5.49,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "HLP",
+      "quality_score": 0.74,
+      "gap_pct": 0.0464,
+      "volume_ratio": 6.51,
+      "rsi": 60.5,
+      "price": 0.88,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AGM",
+      "quality_score": 0.736,
+      "gap_pct": 0.0024,
+      "volume_ratio": 9.27,
+      "rsi": 62.6,
+      "price": 183.07,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "BCS",
+      "quality_score": 0.736,
+      "gap_pct": 0.0178,
+      "volume_ratio": 7.66,
+      "rsi": 50.0,
+      "price": 23.7,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "EP",
+      "quality_score": 0.735,
+      "gap_pct": 0.0146,
+      "volume_ratio": 7.98,
+      "rsi": 52.3,
+      "price": 2.78,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "ALX",
+      "quality_score": 0.733,
+      "gap_pct": 0.0102,
+      "volume_ratio": 8.38,
+      "rsi": 63.4,
+      "price": 247.25,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "CNS",
+      "quality_score": 0.728,
+      "gap_pct": 0.0241,
+      "volume_ratio": 6.75,
+      "rsi": 65.1,
+      "price": 72.81,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "GLO",
+      "quality_score": 0.726,
+      "gap_pct": 0.0042,
+      "volume_ratio": 8.75,
+      "rsi": 71.6,
+      "price": 5.99,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "ET",
+      "quality_score": 0.724,
+      "gap_pct": -0.0183,
+      "volume_ratio": 7.21,
+      "rsi": 50.0,
+      "price": 19.56,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "DGP",
+      "quality_score": 0.721,
+      "gap_pct": 0.0056,
+      "volume_ratio": 8.44,
+      "rsi": 48.6,
+      "price": 184.07,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "FR",
+      "quality_score": 0.721,
+      "gap_pct": 0.0053,
+      "volume_ratio": 8.5,
+      "rsi": 57.1,
+      "price": 62.75,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AI",
+      "quality_score": 0.714,
+      "gap_pct": 0.0251,
+      "volume_ratio": 6.2,
+      "rsi": 68.4,
+      "price": 9.82,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "DECK",
+      "quality_score": 0.709,
+      "gap_pct": -0.0213,
+      "volume_ratio": 6.41,
+      "rsi": 55.1,
+      "price": 100.53,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "GPZ",
+      "quality_score": 0.705,
+      "gap_pct": 0.0127,
+      "volume_ratio": 7.17,
+      "rsi": 41.8,
+      "price": 23.89,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "FN",
+      "quality_score": 0.703,
+      "gap_pct": -0.0136,
+      "volume_ratio": 7.03,
+      "rsi": 67.8,
+      "price": 617.61,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "EWX",
+      "quality_score": 0.701,
+      "gap_pct": 0.0101,
+      "volume_ratio": 7.31,
+      "rsi": 66.8,
+      "price": 75.18,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "CUZ",
+      "quality_score": 0.7,
+      "gap_pct": 0.0213,
+      "volume_ratio": 6.12,
+      "rsi": 59.0,
+      "price": 26.81,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "DY",
+      "quality_score": 0.7,
+      "gap_pct": 0.0053,
+      "volume_ratio": 7.77,
+      "rsi": 38.9,
+      "price": 428.63,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AG",
+      "quality_score": 0.697,
+      "gap_pct": 0.0077,
+      "volume_ratio": 7.42,
+      "rsi": 41.0,
+      "price": 21.53,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "DE",
+      "quality_score": 0.697,
+      "gap_pct": -0.0077,
+      "volume_ratio": 7.43,
+      "rsi": 63.3,
+      "price": 576.09,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "FMX",
+      "quality_score": 0.697,
+      "gap_pct": 0.0138,
+      "volume_ratio": 6.79,
+      "rsi": 50.7,
+      "price": 121.56,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AAPL",
+      "quality_score": 0.694,
+      "gap_pct": 0.0183,
+      "volume_ratio": 6.23,
+      "rsi": 75.8,
+      "price": 292.69,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AZO",
+      "quality_score": 0.691,
+      "gap_pct": -0.0126,
+      "volume_ratio": 6.72,
+      "rsi": 45.6,
+      "price": 3510.06,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "BGH",
+      "quality_score": 0.687,
+      "gap_pct": 0.0081,
+      "volume_ratio": 7.06,
+      "rsi": 32.2,
+      "price": 14.31,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "BCH",
+      "quality_score": 0.686,
+      "gap_pct": -0.0025,
+      "volume_ratio": 7.62,
+      "rsi": 60.9,
+      "price": 36.38,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "EPS",
+      "quality_score": 0.684,
+      "gap_pct": 0.007,
+      "volume_ratio": 7.06,
+      "rsi": 67.4,
+      "price": 76.81,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "HIO",
+      "quality_score": 0.684,
+      "gap_pct": 0.0027,
+      "volume_ratio": 7.52,
+      "rsi": 55.6,
+      "price": 3.68,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AII",
+      "quality_score": 0.672,
+      "gap_pct": 0.0033,
+      "volume_ratio": 7.07,
+      "rsi": 54.5,
+      "price": 19.74,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "GHI",
+      "quality_score": 0.669,
+      "gap_pct": 0.0066,
+      "volume_ratio": 6.6,
+      "rsi": 53.9,
+      "price": 5.32,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "CNO",
+      "quality_score": 0.666,
+      "gap_pct": 0.0046,
+      "volume_ratio": 6.71,
+      "rsi": 61.4,
+      "price": 46.11,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "CMU",
+      "quality_score": 0.665,
+      "gap_pct": 0.0056,
+      "volume_ratio": 6.58,
+      "rsi": 49.9,
+      "price": 3.55,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "PPT",
+      "quality_score": 0.662,
+      "gap_pct": 0.0,
+      "volume_ratio": 7.05,
+      "rsi": 55.8,
+      "price": 3.51,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "IX",
+      "quality_score": 0.661,
+      "gap_pct": 0.019,
+      "volume_ratio": 5.06,
+      "rsi": 52.5,
+      "price": 33.82,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "BBD",
+      "quality_score": 0.66,
+      "gap_pct": 0.0094,
+      "volume_ratio": 6.01,
+      "rsi": 77.7,
+      "price": 3.78,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "FXY",
+      "quality_score": 0.658,
+      "gap_pct": 0.0014,
+      "volume_ratio": 6.79,
+      "rsi": 50.0,
+      "price": 58.64,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "EIX",
+      "quality_score": 0.655,
+      "gap_pct": 0.0135,
+      "volume_ratio": 5.44,
+      "rsi": 63.9,
+      "price": 69.5,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "BIP",
+      "quality_score": 0.652,
+      "gap_pct": -0.0108,
+      "volume_ratio": 5.62,
+      "rsi": 59.4,
+      "price": 36.57,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "GSY",
+      "quality_score": 0.651,
+      "gap_pct": 0.0005,
+      "volume_ratio": 6.64,
+      "rsi": 49.9,
+      "price": 50.22,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "DHY",
+      "quality_score": 0.646,
+      "gap_pct": 0.0085,
+      "volume_ratio": 5.66,
+      "rsi": 50.0,
+      "price": 1.77,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "BW",
+      "quality_score": 0.637,
+      "gap_pct": 0.004,
+      "volume_ratio": 5.81,
+      "rsi": 76.5,
+      "price": 14.9,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "HPS",
+      "quality_score": 0.634,
+      "gap_pct": 0.0054,
+      "volume_ratio": 5.56,
+      "rsi": 42.4,
+      "price": 14.91,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "IYZ",
+      "quality_score": 0.634,
+      "gap_pct": 0.0052,
+      "volume_ratio": 5.59,
+      "rsi": 50.0,
+      "price": 41.38,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "NUV",
+      "quality_score": 0.629,
+      "gap_pct": 0.0016,
+      "volume_ratio": 5.81,
+      "rsi": 55.1,
+      "price": 9.23,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AX",
+      "quality_score": 0.628,
+      "gap_pct": -0.0007,
+      "volume_ratio": 5.85,
+      "rsi": 45.3,
+      "price": 87.61,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "RY",
+      "quality_score": 0.627,
+      "gap_pct": 0.0011,
+      "volume_ratio": 5.79,
+      "rsi": 54.7,
+      "price": 181.55,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "CHY",
+      "quality_score": 0.623,
+      "gap_pct": 0.007,
+      "volume_ratio": 5.03,
+      "rsi": 62.5,
+      "price": 12.86,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "CCD",
+      "quality_score": 0.622,
+      "gap_pct": 0.006,
+      "volume_ratio": 5.11,
+      "rsi": 57.3,
+      "price": 24.95,
+      "catalyst_status": "no_catalyst"
+    },
+    {
+      "symbol": "AFK",
+      "quality_score": 0.618,
+      "gap_pct": 0.0046,
+      "volume_ratio": 5.13,
+      "rsi": 56.7,
+      "price": 28.27,
+      "catalyst_status": "no_catalyst"
+    }
+  ],
+  "summary": {
+    "total_tickers_scanned": 3838,
+    "successfully_downloaded": 851,
+    "successfully_scored": 165,
+    "with_catalyst": 94,
+    "entry_signals_generated": 7,
+    "failed_downloads": 2987,
+    "high_quality_candidates_no_catalyst": 71
+  }
+}
